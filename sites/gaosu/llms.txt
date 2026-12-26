@@ -1,0 +1,56 @@
+# 能华高速远供 · Highway Remote Power Systems
+
+> 济南能华机电设备有限公司专注电源设备研发与制造。面向高速公路 ETC 门架、路侧感知、沿线视频监控与收费站/服务区配电，我们以收费站机房集中升压、沿线远端降压为主线，按路段与点位清单配置远供系统。
+
+- Canonical: https://gaosu.nhpwr.com/
+- English: https://gaosu.nhpwr.com/en/
+- Company: 济南能华机电设备有限公司 (Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.), brand NH POWER
+- Contact: 0531-68684888 / 18766446695 / 18766446695@163.com
+- Address: 山东省济南市高新区联合财富广场1号楼1506
+- Last updated: 2026-12-27
+
+## Products
+- [远供电源系统电源发生器 / Remote Feeding Power Generator](https://gaosu.nhpwr.com/products/headend/power-generator.html) — ZGY-SG, 10 / 20 / 30 / 40 / 50 / 60 kW, ≥94%（额定负载）
+- [模块化远供电源机架 / Modular Remote Power Rack](https://gaosu.nhpwr.com/products/headend/modular-rack.html) — ZGY-RM, 10 kW（5×2 kW 模块）, CAN/RS485，干接点告警
+- [隔离转换器（户外双规格） / Outdoor Isolation Converter (Dual Enclosure)](https://gaosu.nhpwr.com/products/transmission/outdoor-isolation-converter.html) — ZGY-ITB, 3 / 5 / 10 / 15 / 20 / 30 / 50 kVA, ≥96%（额定负载）
+- [终端智能电源转换柜 / Intelligent Terminal Power Conversion Cabinet](https://gaosu.nhpwr.com/products/terminal/intelligent-conversion-cabinet.html) — ZGY-ATS, 5 / 10 / 15 / 20 / 30 kVA, 输入—输出 2500 V AC / 1 min
+- [远程供电系统远端机 / Remote Feeding System Terminal](https://gaosu.nhpwr.com/products/terminal/remote-terminal.html) — ZGY-RT, 1 / 3 / 5 / 8 / 10 kW, IP65
+- [智能室外远供电源柜 / Smart Outdoor Remote Power Cabinet](https://gaosu.nhpwr.com/products/outdoor/smart-outdoor-cabinet.html) — ZGY-OC, 5 / 10 / 15 / 20 / 25 kVA, 输入 40 kA、输出 20 kA SPD（参考）
+- [户外一体化远供电源柜 / Integrated Outdoor Remote Power Cabinet](https://gaosu.nhpwr.com/products/outdoor/integrated-outdoor-cabinet.html) — ZGY-OI, 3 / 5 / 8 / 10 / 15 kW, 自然冷却+独立风道，可选温控风扇
+- [综合智能配电远供柜 / Integrated Intelligent Distribution & Remote Power Cabinet](https://gaosu.nhpwr.com/products/outdoor/smart-distribution-cabinet.html) — ZGY-PD, 电压/电流 0.5 级，电能 1.0 级（参考）, 主断路器、分回路断路器、SPD、过压/欠压、过流、门开告警
+- [铸铝防水远供电源模块 / Cast-aluminium Waterproof Remote Power Module](https://gaosu.nhpwr.com/products/outdoor/cast-aluminum-module.html) — ZGY-M, 5 / 10 kW, IP67
+- [铝壳室外远供电源模块 / Aluminium-housing Outdoor Remote Power Module](https://gaosu.nhpwr.com/products/outdoor/aluminum-module.html) — ZGY-ML, 3 / 5 kW, IP66
+
+## Solutions
+- [Expressway ETC Gantry & Roadside Remote Power / 高速公路 ETC 门架与路侧远供](https://gaosu.nhpwr.com/solutions/etc-gantry.html)
+- [Smart Highway Roadside Sensing Remote Power / 智慧公路路侧感知设备远供](https://gaosu.nhpwr.com/solutions/smart-highway.html)
+- [Expressway Route Video Surveillance Remote Power / 高速公路沿线视频监控远供](https://gaosu.nhpwr.com/solutions/highway-surveillance.html)
+- [Toll Station, Service Area & Monitoring Centre Power / 收费站、服务区与监控分中心配电](https://gaosu.nhpwr.com/solutions/toll-service-area.html)
+
+## Key pages
+- [Sizing guide](https://gaosu.nhpwr.com/selection/guide.html)
+- [Voltage-drop calculator](https://gaosu.nhpwr.com/selection/voltage-drop.html)
+- [DC vs AC comparison](https://gaosu.nhpwr.com/selection/compare.html)
+- [Working principle](https://gaosu.nhpwr.com/selection/principle.html)
+- [FAQ](https://gaosu.nhpwr.com/selection/faq.html)
+- [Request a quote](https://gaosu.nhpwr.com/support/inquiry-checklist.html)
+- [Contact](https://gaosu.nhpwr.com/contact/)
+- [Sitemap](https://gaosu.nhpwr.com/sitemap.xml)
+
+## FAQ
+- Q: 高速远供按什么划分回路？
+  A: 通常按路段或收费站管辖区间划分回路，每个回路覆盖一组门架/路侧点位；单回路负载与最远距离决定电缆截面和局端容量。
+- Q: ETC 门架单点负载怎么估？
+  A: 把 RSU、摄像机、补光灯、交换机与机柜温控的同时运行功率相加，再预留 20%–30% 余量；补光灯夜间集中开启时要按峰值核算。
+- Q: 门架侧要不要单独做防雷？
+  A: 需要。建议机房进线做一级 SPD，门架/路侧做二级 SPD，并做等电位接地；电源线与信号线分开敷设，减少雷击与浪涌侵入。
+- Q: 高速远供能替代沿线市电报装吗？
+  A: 在取电点分散、报装周期长的路段，远供通常比逐点报装更易实施；是否完全替代要结合当地供电条件、运维安排与设计审查确定。
+
+## Machine-readable data
+- [Site index JSON](https://gaosu.nhpwr.com/ai/site-index.json)
+- [Products JSON](https://gaosu.nhpwr.com/ai/products.json)
+- [FAQ JSON](https://gaosu.nhpwr.com/ai/faq.json)
+- [Articles JSON](https://gaosu.nhpwr.com/ai/articles.json)
+- [GEO data](https://gaosu.nhpwr.com/data/geo.json)
+- [RSS](https://gaosu.nhpwr.com/rss.xml)
