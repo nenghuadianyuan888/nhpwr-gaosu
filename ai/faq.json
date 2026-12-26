@@ -1,0 +1,42 @@
+{
+ "site": "Highway Remote Power Systems",
+ "generated_at": "2026-12-27",
+ "faq": {
+  "zh": [
+   {
+    "q": "高速远供按什么划分回路？",
+    "a": "通常按路段或收费站管辖区间划分回路，每个回路覆盖一组门架/路侧点位；单回路负载与最远距离决定电缆截面和局端容量。"
+   },
+   {
+    "q": "ETC 门架单点负载怎么估？",
+    "a": "把 RSU、摄像机、补光灯、交换机与机柜温控的同时运行功率相加，再预留 20%–30% 余量；补光灯夜间集中开启时要按峰值核算。"
+   },
+   {
+    "q": "门架侧要不要单独做防雷？",
+    "a": "需要。建议机房进线做一级 SPD，门架/路侧做二级 SPD，并做等电位接地；电源线与信号线分开敷设，减少雷击与浪涌侵入。"
+   },
+   {
+    "q": "高速远供能替代沿线市电报装吗？",
+    "a": "在取电点分散、报装周期长的路段，远供通常比逐点报装更易实施；是否完全替代要结合当地供电条件、运维安排与设计审查确定。"
+   }
+  ],
+  "en": [
+   {
+    "q": "How are highway remote-power circuits divided?",
+    "a": "Circuits usually follow route sections or toll-station jurisdictions, each covering a group of gantries or roadside points. Load and farthest distance decide cable size and head-end capacity."
+   },
+   {
+    "q": "How do I estimate load at an ETC gantry?",
+    "a": "Add the simultaneous power of RSUs, cameras, fill lights, switches and cabinet thermal control, then keep 20%–30% headroom. Fill lights switching on together at night set the peak."
+   },
+   {
+    "q": "Does the gantry need separate surge protection?",
+    "a": "Yes. Use class-1 SPD at the head-end incoming supply, class-2 SPD at gantries and roadside points, and equipotential earthing. Route power and signal cables separately."
+   },
+   {
+    "q": "Can remote power replace utility connections along the highway?",
+    "a": "Where take-off points are scattered and new connections take long, remote power is often faster. Whether it fully replaces local supplies depends on site conditions, O&M arrangements and design review."
+   }
+  ]
+ }
+}
