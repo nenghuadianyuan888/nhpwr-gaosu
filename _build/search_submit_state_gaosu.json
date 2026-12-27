@@ -1,0 +1,44 @@
+{
+ "full_indexnow_at": "2026-12-27 08:42:17 +0800",
+ "full_indexnow_count": 120,
+ "bing_sitemap_ping_at": "2026-12-27 08:42:18 +0800",
+ "google_sitemap_ping_at": "2026-12-27 08:42:19 +0800",
+ "last_run": {
+  "at": "2026-12-27 08:42:15 +0800",
+  "site": "gaosu",
+  "host": "gaosu.nhpwr.com",
+  "url_count": 120,
+  "indexnow_full": [
+   {
+    "endpoint": "https://api.indexnow.org/indexnow",
+    "status": 202,
+    "body": ""
+   },
+   {
+    "endpoint": "https://www.bing.com/indexnow",
+    "status": 403,
+    "body": ""
+   }
+  ],
+  "bing_sitemap_ping": [
+   {
+    "sitemap": "https://gaosu.nhpwr.com/sitemap.xml",
+    "status": 404
+   },
+   {
+    "sitemap": "https://gaosu.nhpwr.com/sitemap-en.xml",
+    "status": 410
+   }
+  ],
+  "google_sitemap_ping": [
+   {
+    "sitemap": "https://gaosu.nhpwr.com/sitemap.xml",
+    "status": 503
+   },
+   {
+    "sitemap": "https://gaosu.nhpwr.com/sitemap-en.xml",
+    "status": 503
+   }
+  ]
+ }
+}
