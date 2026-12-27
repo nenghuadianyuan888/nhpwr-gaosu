@@ -1,722 +1,1225 @@
-[
- {
-  "rel": "",
-  "lang": "zh",
-  "title": "高速公路远距离供电_ETC门架远供电源_智慧公路远供方案-能华",
-  "type": ""
- },
- {
-  "rel": "products/",
-  "lang": "zh",
-  "title": "高速远供设备_产品中心_门架与路侧远供设备-能华",
-  "type": ""
- },
- {
-  "rel": "products/headend/",
-  "lang": "zh",
-  "title": "高速远供局端设备_收费站升压电源发生器_模块化机架-能华",
-  "type": ""
- },
- {
-  "rel": "products/headend/power-generator.html",
-  "lang": "zh",
-  "title": "高速公路远供电源发生器_ZGY-SG系列_收费站集中升压-能华",
-  "type": ""
- },
- {
-  "rel": "products/headend/modular-rack.html",
-  "lang": "zh",
-  "title": "高速机房模块化远供电源_ZGY-RM系列_收费站机房-能华",
-  "type": ""
- },
- {
-  "rel": "products/transmission/",
-  "lang": "zh",
-  "title": "高速远供户外隔离转换器_路侧与门架下方隔离-能华",
-  "type": ""
- },
- {
-  "rel": "products/transmission/outdoor-isolation-converter.html",
-  "lang": "zh",
-  "title": "高速远供户外隔离转换器_ZGY-ITB系列_IP55路侧安装-能华",
-  "type": ""
- },
- {
-  "rel": "products/terminal/",
-  "lang": "zh",
-  "title": "高速远供末端设备_门架与路侧远端机_终端转换柜-能华",
-  "type": ""
- },
- {
-  "rel": "products/terminal/intelligent-conversion-cabinet.html",
-  "lang": "zh",
-  "title": "高速终端智能电源转换柜_ZGY-ATS系列_门架与监控箱-能华",
-  "type": ""
- },
- {
-  "rel": "products/terminal/remote-terminal.html",
-  "lang": "zh",
-  "title": "高速远供远端机_ZGY-RT系列_ETC门架与路侧降压-能华",
-  "type": ""
- },
- {
-  "rel": "products/outdoor/",
-  "lang": "zh",
-  "title": "高速远供电源柜_路侧与收费站外场户外柜_模块-能华",
-  "type": ""
- },
- {
-  "rel": "products/outdoor/smart-outdoor-cabinet.html",
-  "lang": "zh",
-  "title": "高速智能室外远供电源柜_ZGY-OC系列_路侧部署-能华",
-  "type": ""
- },
- {
-  "rel": "products/outdoor/integrated-outdoor-cabinet.html",
-  "lang": "zh",
-  "title": "高速户外一体化远供电源柜_ZGY-OI系列_路侧一体化-能华",
-  "type": ""
- },
- {
-  "rel": "products/outdoor/smart-distribution-cabinet.html",
-  "lang": "zh",
-  "title": "高速综合智能配电远供柜_ZGY-PD系列_收费站与服务区-能华",
-  "type": ""
- },
- {
-  "rel": "products/outdoor/cast-aluminum-module.html",
-  "lang": "zh",
-  "title": "高速防水远供电源模块_ZGY-M系列_IP67路侧抱杆-能华",
-  "type": ""
- },
- {
-  "rel": "products/outdoor/aluminum-module.html",
-  "lang": "zh",
-  "title": "高速铝壳远供电源模块_ZGY-ML系列_IP66轻量化-能华",
-  "type": ""
- },
- {
-  "rel": "solutions/",
-  "lang": "zh",
-  "title": "高速公路远供方案_ETC门架智慧公路沿线监控-能华",
-  "type": ""
- },
- {
-  "rel": "solutions/etc-gantry.html",
-  "lang": "zh",
-  "title": "高速公路远距离供电方案_ETC门架与路侧远供-能华",
-  "type": ""
- },
- {
-  "rel": "solutions/smart-highway.html",
-  "lang": "zh",
-  "title": "智慧公路路侧感知设备远供方案_RSU雷达摄像机-能华",
-  "type": ""
- },
- {
-  "rel": "solutions/highway-surveillance.html",
-  "lang": "zh",
-  "title": "高速公路沿线视频监控远供方案_道路监控立杆集中供电-能华",
-  "type": ""
- },
- {
-  "rel": "solutions/toll-service-area.html",
-  "lang": "zh",
-  "title": "高速公路收费站与服务区远供方案_集中配电与扩容-能华",
-  "type": ""
- },
- {
-  "rel": "selection/guide.html",
-  "lang": "zh",
-  "title": "高速公路远供系统选型指南_按路段算出设备配置-能华",
-  "type": ""
- },
- {
-  "rel": "selection/voltage-drop.html",
-  "lang": "zh",
-  "title": "ETC门架供电距离与压降计算_线径与回路核算-能华",
-  "type": ""
- },
- {
-  "rel": "selection/compare.html",
-  "lang": "zh",
-  "title": "高速公路远供和本地取电区别_三种高速供电方式对比-能华",
-  "type": ""
- },
- {
-  "rel": "selection/principle.html",
-  "lang": "zh",
-  "title": "高速公路远供系统原理_收费站升压与沿线降压图解-能华",
-  "type": ""
- },
- {
-  "rel": "selection/faq.html",
-  "lang": "zh",
-  "title": "高速公路远供常见问题FAQ_距离_门架_安装_故障-能华",
-  "type": ""
- },
- {
-  "rel": "cases/",
-  "lang": "zh",
-  "title": "高速远供案例_ETC门架与智慧公路项目实录-能华",
-  "type": ""
- },
- {
-  "rel": "cases/etc-gantry.html",
-  "lang": "zh",
-  "title": "高速公路ETC门架远供案例_门架点位与配置实录-能华",
-  "type": ""
- },
- {
-  "rel": "cases/smart-road.html",
-  "lang": "zh",
-  "title": "智慧公路路侧感知设备远供案例_路侧点位配置实录-能华",
-  "type": ""
- },
- {
-  "rel": "support/downloads.html",
-  "lang": "zh",
-  "title": "资料下载中心_高速远供选型手册_说明书与图纸-能华",
-  "type": ""
- },
- {
-  "rel": "support/installation.html",
-  "lang": "zh",
-  "title": "高速远供安装调试指南_接线图与验收要点-能华",
-  "type": ""
- },
- {
-  "rel": "support/inquiry-checklist.html",
-  "lang": "zh",
-  "title": "高速远供选型询价清单_6项参数快速报价-能华",
-  "type": ""
- },
- {
-  "rel": "about/",
-  "lang": "zh",
-  "title": "关于能华_高速远供设备厂家_济南能华机电设备有限公司-能华",
-  "type": ""
- },
- {
-  "rel": "about/factory.html",
-  "lang": "zh",
-  "title": "工厂与资质_高速远供电源生产厂家_济南能华机电-能华",
-  "type": ""
- },
- {
-  "rel": "contact/",
-  "lang": "zh",
-  "title": "联系我们_高速远供选型咨询与报价-能华",
-  "type": ""
- },
- {
-  "rel": "news/",
-  "lang": "zh",
-  "title": "新闻资讯_高速远供技术文章与行业动态-能华",
-  "type": ""
- },
- {
-  "rel": "news/daily-20261227-10/",
-  "lang": "zh",
-  "title": "高速公路远距离供电：询价要提供哪些参数？6项资料清单_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/daily-20261227-09/",
-  "lang": "zh",
-  "title": "高速远供非标定制：怎么远程监控？RS485、告警与重启配置_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/daily-20261227-08/",
-  "lang": "zh",
-  "title": "高速远供质保：后期要扩容，主干线和回路怎么预留？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/daily-20261227-07/",
-  "lang": "zh",
-  "title": "高速远供招标：拓扑怎么布？点对点、集中供多点与分段比较_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/daily-20261227-06/",
-  "lang": "zh",
-  "title": "高速远供价格：防雷接地怎么做？SPD分级与IP等级选择_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/daily-20261227-05/",
-  "lang": "zh",
-  "title": "高速远供厂家：末端48V/220V怎么匹配？最低输入电压核对_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/daily-20261227-04/",
-  "lang": "zh",
-  "title": "高速远供对比：电缆截面怎么选？12km回路核算示例_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/daily-20261227-03/",
-  "lang": "zh",
-  "title": "高速远供改造：局端容量选多大？并机与N+1配置说明_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/daily-20261227-02/",
-  "lang": "zh",
-  "title": "收费站远供：负载怎么统计？同时率与20%余量的取法_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/daily-20261227-01/",
-  "lang": "zh",
-  "title": "高速监控远供：压降怎么算？以9km、3.0kW为例_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s28/",
-  "lang": "zh",
-  "title": "高速远供非标定制：路侧非标柜与模块定制流程_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s27/",
-  "lang": "zh",
-  "title": "高速远供质保：高速远供设备交期与质保怎么约定？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s26/",
-  "lang": "zh",
-  "title": "高速远供招标：高速远供设备招标技术要求模板_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s25/",
-  "lang": "zh",
-  "title": "高速远供价格：高速公路远供设备报价由什么决定？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s24/",
-  "lang": "zh",
-  "title": "高速远供厂家：高速公路远供电源厂家怎么选？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s23/",
-  "lang": "zh",
-  "title": "高速远供对比：高速远供和沿线本地取电比省在哪？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s22/",
-  "lang": "zh",
-  "title": "高速远供改造：高速旧路段远供加装：不停车施工怎么做？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s21/",
-  "lang": "zh",
-  "title": "收费站远供：收费站与服务区怎么集中配电？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s20/",
-  "lang": "zh",
-  "title": "高速监控远供：高速公路沿线监控怎么远供？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s19/",
-  "lang": "zh",
-  "title": "智慧公路远供：智慧公路 RSU、雷达与摄像机怎么集中供电？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s18/",
-  "lang": "zh",
-  "title": "ETC门架远供：高速公路 ETC 门架远距离供电怎么做？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s17/",
-  "lang": "zh",
-  "title": "高速远供巡检：高速远供日常巡检清单_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s16/",
-  "lang": "zh",
-  "title": "高速远供故障排查：高速远供故障怎么排查？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s15/",
-  "lang": "zh",
-  "title": "高速远供运维：高速公路冬季低温与夏季高温怎么运维？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s14/",
-  "lang": "zh",
-  "title": "高速远供防雷接地怎么做？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s13/",
-  "lang": "zh",
-  "title": "高速远供接线图与门架安装要点_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s12/",
-  "lang": "zh",
-  "title": "高速远供备电：高速远供的备电与扩容怎么设计？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s11/",
-  "lang": "zh",
-  "title": "高速供电电压不够：高速远供末端电压不够怎么办？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s10/",
-  "lang": "zh",
-  "title": "高速路侧设备功耗：门架与路侧设备功耗清单怎么列？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s09/",
-  "lang": "zh",
-  "title": "高速远供电缆选择：高速公路远供电缆怎么选？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s08/",
-  "lang": "zh",
-  "title": "高速远供回路：一个回路能带几个 ETC 门架？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s07/",
-  "lang": "zh",
-  "title": "高速远供压降计算：ETC 门架供电距离与压降怎么算？含算例_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s06/",
-  "lang": "zh",
-  "title": "高速公路远供选型：高速公路远供系统怎么选？按路段五步算配置_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s05/",
-  "lang": "zh",
-  "title": "ETC门架供电：ETC 门架的负载与供电特点_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s04/",
-  "lang": "zh",
-  "title": "高速远供系统组成：高速公路远供系统由哪些设备组成？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s03/",
-  "lang": "zh",
-  "title": "高速远供对比：高速远供和交流远供有什么区别？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s02/",
-  "lang": "zh",
-  "title": "高速远供原理：高速远供为什么要在收费站机房集中升压？_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "news/s01/",
-  "lang": "zh",
-  "title": "高速公路远距离供电是什么？收费站升压+沿线降压讲清_高速远供_能华",
-  "type": ""
- },
- {
-  "rel": "en/",
-  "lang": "en",
-  "title": "Highway Remote Power | ETC Gantry & Roadside Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/",
-  "lang": "en",
-  "title": "Highway Remote Power Products | Head-end, Line, Terminal & Outdoor Equipment | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/headend/",
-  "lang": "en",
-  "title": "Head-end Generation – Highway Remote Power Equipment | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/headend/power-generator.html",
-  "lang": "en",
-  "title": "Remote Feeding Power Generator ZGY-SG | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/headend/modular-rack.html",
-  "lang": "en",
-  "title": "Modular Remote Power Rack ZGY-RM | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/transmission/",
-  "lang": "en",
-  "title": "Line Transmission & Isolation – Highway Remote Power Equipment | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/transmission/outdoor-isolation-converter.html",
-  "lang": "en",
-  "title": "Outdoor Isolation Converter (Dual Enclosure) ZGY-ITB | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/terminal/",
-  "lang": "en",
-  "title": "Terminal Conversion & Distribution – Highway Remote Power Equipment | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/terminal/intelligent-conversion-cabinet.html",
-  "lang": "en",
-  "title": "Intelligent Terminal Power Conversion Cabinet ZGY-ATS | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/terminal/remote-terminal.html",
-  "lang": "en",
-  "title": "Remote Feeding System Terminal ZGY-RT | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/outdoor/",
-  "lang": "en",
-  "title": "Outdoor Cabinets & Power Modules – Highway Remote Power Equipment | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/outdoor/smart-outdoor-cabinet.html",
-  "lang": "en",
-  "title": "Smart Outdoor Remote Power Cabinet ZGY-OC | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/outdoor/integrated-outdoor-cabinet.html",
-  "lang": "en",
-  "title": "Integrated Outdoor Remote Power Cabinet ZGY-OI | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/outdoor/smart-distribution-cabinet.html",
-  "lang": "en",
-  "title": "Integrated Intelligent Distribution & Remote Power Cabinet ZGY-PD | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/outdoor/cast-aluminum-module.html",
-  "lang": "en",
-  "title": "Cast-aluminium Waterproof Remote Power Module ZGY-M | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/products/outdoor/aluminum-module.html",
-  "lang": "en",
-  "title": "Aluminium-housing Outdoor Remote Power Module ZGY-ML | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/solutions/",
-  "lang": "en",
-  "title": "Highway Remote Power Solutions by Application | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/solutions/etc-gantry.html",
-  "lang": "en",
-  "title": "Expressway ETC Gantry & Roadside Remote Power | Highway Remote Power Solution | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/solutions/smart-highway.html",
-  "lang": "en",
-  "title": "Smart Highway Roadside Sensing Remote Power | Highway Remote Power Solution | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/solutions/highway-surveillance.html",
-  "lang": "en",
-  "title": "Expressway Route Video Surveillance Remote Power | Highway Remote Power Solution | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/solutions/toll-service-area.html",
-  "lang": "en",
-  "title": "Toll Station, Service Area & Monitoring Centre Power | Highway Remote Power Solution | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/selection/guide.html",
-  "lang": "en",
-  "title": "Highway Remote Power Sizing Guide – Five Steps to Select a System | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/selection/voltage-drop.html",
-  "lang": "en",
-  "title": "Remote Power Voltage Drop Calculator | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/selection/compare.html",
-  "lang": "en",
-  "title": "DC Remote Power vs AC Remote Power vs Local Supply | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/selection/principle.html",
-  "lang": "en",
-  "title": "How DC Remote Power Works – System Principle | Highway Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/selection/faq.html",
-  "lang": "en",
-  "title": "Highway Remote Power FAQ – Frequently Asked Questions | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/cases/",
-  "lang": "en",
-  "title": "Highway Remote Power Project Reference Templates | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/cases/etc-gantry.html",
-  "lang": "en",
-  "title": "Highway Remote Power Case Reference: Expressway ETC Gantry Remote Power | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/cases/smart-road.html",
-  "lang": "en",
-  "title": "Highway Remote Power Case Reference: Remote Power Reference Project | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/support/downloads.html",
-  "lang": "en",
-  "title": "Highway Remote Power Technical Downloads – Selection Manuals & Datasheets | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/support/installation.html",
-  "lang": "en",
-  "title": "Highway Remote Power Installation & Commissioning Guide | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/support/inquiry-checklist.html",
-  "lang": "en",
-  "title": "Request a Highway Remote Power Quote – Six Inputs for a Fast Proposal | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/about/",
-  "lang": "en",
-  "title": "About NH POWER – Highway Remote Power Manufacturer | Jinan Nenghua",
-  "type": ""
- },
- {
-  "rel": "en/about/factory.html",
-  "lang": "en",
-  "title": "NH POWER Factory – Manufacturing & Testing | Highway Remote Power",
-  "type": ""
- },
- {
-  "rel": "en/contact/",
-  "lang": "en",
-  "title": "Contact NH POWER – Highway Remote Power Engineering & Sales",
-  "type": ""
- },
- {
-  "rel": "en/news/",
-  "lang": "en",
-  "title": "Highway Remote Power News & Technical Insights | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/news/voltage-drop/",
-  "lang": "en",
-  "title": "How to calculate voltage drop on a 400–1500 V  | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/news/rfq-checklist/",
-  "lang": "en",
-  "title": "Five inputs every remote power RFQ should incl | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/news/dc-vs-local-ac/",
-  "lang": "en",
-  "title": "DC remote power vs local AC connections for sc | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/news/ip65-vs-ip67/",
-  "lang": "en",
-  "title": "IP65 vs IP67: choosing outdoor enclosures and  | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/news/spd-and-earthing/",
-  "lang": "en",
-  "title": "Designing surge protection and earthing for lo | NH POWER",
-  "type": ""
- },
- {
-  "rel": "en/news/commissioning/",
-  "lang": "en",
-  "title": "A practical checklist for remote power commiss | NH POWER",
-  "type": ""
- },
- {
-  "rel": "privacy/",
-  "lang": "zh",
-  "title": "隐私政策_能华机电",
-  "type": ""
- },
- {
-  "rel": "en/privacy/",
-  "lang": "en",
-  "title": "Privacy Policy | NH POWER",
-  "type": ""
- },
- {
-  "rel": "sitemap/",
-  "lang": "zh",
-  "title": "网站地图_能华机电",
-  "type": ""
- },
- {
-  "rel": "en/sitemap/",
-  "lang": "en",
-  "title": "Highway Remote Power Site Map – All Pages | NH POWER",
-  "type": ""
- }
-]
+{
+ "generated_at": "2026-12-27",
+ "total": 5203,
+ "article_pages": 5038,
+ "core_pages": [
+  {
+   "rel": "",
+   "lang": "zh",
+   "title": "高速公路远距离供电_ETC门架远供电源_智慧公路远供方案-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/",
+   "lang": "zh",
+   "title": "高速远供设备_产品中心_门架与路侧远供设备-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/headend/",
+   "lang": "zh",
+   "title": "高速远供局端设备_收费站升压电源发生器_模块化机架-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/headend/power-generator.html",
+   "lang": "zh",
+   "title": "高速公路远供电源发生器_ZGY-SG系列_收费站集中升压-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/headend/modular-rack.html",
+   "lang": "zh",
+   "title": "高速机房模块化远供电源_ZGY-RM系列_收费站机房-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/transmission/",
+   "lang": "zh",
+   "title": "高速远供户外隔离转换器_路侧与门架下方隔离-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/transmission/outdoor-isolation-converter.html",
+   "lang": "zh",
+   "title": "高速远供户外隔离转换器_ZGY-ITB系列_IP55路侧安装-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/terminal/",
+   "lang": "zh",
+   "title": "高速远供末端设备_门架与路侧远端机_终端转换柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/terminal/intelligent-conversion-cabinet.html",
+   "lang": "zh",
+   "title": "高速终端智能电源转换柜_ZGY-ATS系列_门架与监控箱-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/terminal/remote-terminal.html",
+   "lang": "zh",
+   "title": "高速远供远端机_ZGY-RT系列_ETC门架与路侧降压-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/",
+   "lang": "zh",
+   "title": "高速远供电源柜_路侧与收费站外场户外柜_模块-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/smart-outdoor-cabinet.html",
+   "lang": "zh",
+   "title": "高速智能室外远供电源柜_ZGY-OC系列_路侧部署-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/integrated-outdoor-cabinet.html",
+   "lang": "zh",
+   "title": "高速户外一体化远供电源柜_ZGY-OI系列_路侧一体化-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/smart-distribution-cabinet.html",
+   "lang": "zh",
+   "title": "高速综合智能配电远供柜_ZGY-PD系列_收费站与服务区-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/cast-aluminum-module.html",
+   "lang": "zh",
+   "title": "高速防水远供电源模块_ZGY-M系列_IP67路侧抱杆-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/aluminum-module.html",
+   "lang": "zh",
+   "title": "高速铝壳远供电源模块_ZGY-ML系列_IP66轻量化-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/",
+   "lang": "zh",
+   "title": "高速公路远供方案_ETC门架智慧公路沿线监控-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/etc-gantry.html",
+   "lang": "zh",
+   "title": "高速公路远距离供电方案_ETC门架与路侧远供-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/smart-highway.html",
+   "lang": "zh",
+   "title": "智慧公路路侧感知设备远供方案_RSU雷达摄像机-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/highway-surveillance.html",
+   "lang": "zh",
+   "title": "高速公路沿线视频监控远供方案_道路监控立杆集中供电-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/toll-service-area.html",
+   "lang": "zh",
+   "title": "高速公路收费站与服务区远供方案_集中配电与扩容-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/guide.html",
+   "lang": "zh",
+   "title": "高速公路远供系统选型指南_按路段算出设备配置-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/voltage-drop.html",
+   "lang": "zh",
+   "title": "ETC门架供电距离与压降计算_线径与回路核算-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/compare.html",
+   "lang": "zh",
+   "title": "高速公路远供和本地取电区别_三种高速供电方式对比-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/principle.html",
+   "lang": "zh",
+   "title": "高速公路远供系统原理_收费站升压与沿线降压图解-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/faq.html",
+   "lang": "zh",
+   "title": "高速公路远供常见问题FAQ_距离_门架_安装_故障-能华",
+   "type": ""
+  },
+  {
+   "rel": "cases/",
+   "lang": "zh",
+   "title": "高速远供案例_ETC门架与智慧公路项目实录-能华",
+   "type": ""
+  },
+  {
+   "rel": "cases/etc-gantry.html",
+   "lang": "zh",
+   "title": "高速公路ETC门架远供案例_门架点位与配置实录-能华",
+   "type": ""
+  },
+  {
+   "rel": "cases/smart-road.html",
+   "lang": "zh",
+   "title": "智慧公路路侧感知设备远供案例_路侧点位配置实录-能华",
+   "type": ""
+  },
+  {
+   "rel": "support/downloads.html",
+   "lang": "zh",
+   "title": "资料下载中心_高速远供选型手册_说明书与图纸-能华",
+   "type": ""
+  },
+  {
+   "rel": "support/installation.html",
+   "lang": "zh",
+   "title": "高速远供安装调试指南_接线图与验收要点-能华",
+   "type": ""
+  },
+  {
+   "rel": "support/inquiry-checklist.html",
+   "lang": "zh",
+   "title": "高速远供选型询价清单_6项参数快速报价-能华",
+   "type": ""
+  },
+  {
+   "rel": "about/",
+   "lang": "zh",
+   "title": "关于能华_高速远供设备厂家_济南能华机电设备有限公司-能华",
+   "type": ""
+  },
+  {
+   "rel": "about/factory.html",
+   "lang": "zh",
+   "title": "工厂与资质_高速远供电源生产厂家_济南能华机电-能华",
+   "type": ""
+  },
+  {
+   "rel": "contact/",
+   "lang": "zh",
+   "title": "联系我们_高速远供选型咨询与报价-能华",
+   "type": ""
+  },
+  {
+   "rel": "news/",
+   "lang": "zh",
+   "title": "新闻资讯_高速远供技术文章与行业动态-能华",
+   "type": ""
+  },
+  {
+   "rel": "news/page/2/",
+   "lang": "zh",
+   "title": "新闻资讯 第 2 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/3/",
+   "lang": "zh",
+   "title": "新闻资讯 第 3 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/4/",
+   "lang": "zh",
+   "title": "新闻资讯 第 4 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/5/",
+   "lang": "zh",
+   "title": "新闻资讯 第 5 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/6/",
+   "lang": "zh",
+   "title": "新闻资讯 第 6 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/7/",
+   "lang": "zh",
+   "title": "新闻资讯 第 7 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/8/",
+   "lang": "zh",
+   "title": "新闻资讯 第 8 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/9/",
+   "lang": "zh",
+   "title": "新闻资讯 第 9 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/10/",
+   "lang": "zh",
+   "title": "新闻资讯 第 10 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/11/",
+   "lang": "zh",
+   "title": "新闻资讯 第 11 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/12/",
+   "lang": "zh",
+   "title": "新闻资讯 第 12 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/13/",
+   "lang": "zh",
+   "title": "新闻资讯 第 13 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/14/",
+   "lang": "zh",
+   "title": "新闻资讯 第 14 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/15/",
+   "lang": "zh",
+   "title": "新闻资讯 第 15 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/16/",
+   "lang": "zh",
+   "title": "新闻资讯 第 16 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/17/",
+   "lang": "zh",
+   "title": "新闻资讯 第 17 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/18/",
+   "lang": "zh",
+   "title": "新闻资讯 第 18 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/19/",
+   "lang": "zh",
+   "title": "新闻资讯 第 19 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/20/",
+   "lang": "zh",
+   "title": "新闻资讯 第 20 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/21/",
+   "lang": "zh",
+   "title": "新闻资讯 第 21 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/22/",
+   "lang": "zh",
+   "title": "新闻资讯 第 22 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/23/",
+   "lang": "zh",
+   "title": "新闻资讯 第 23 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/24/",
+   "lang": "zh",
+   "title": "新闻资讯 第 24 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/25/",
+   "lang": "zh",
+   "title": "新闻资讯 第 25 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/26/",
+   "lang": "zh",
+   "title": "新闻资讯 第 26 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/27/",
+   "lang": "zh",
+   "title": "新闻资讯 第 27 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/28/",
+   "lang": "zh",
+   "title": "新闻资讯 第 28 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/29/",
+   "lang": "zh",
+   "title": "新闻资讯 第 29 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/30/",
+   "lang": "zh",
+   "title": "新闻资讯 第 30 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/31/",
+   "lang": "zh",
+   "title": "新闻资讯 第 31 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/32/",
+   "lang": "zh",
+   "title": "新闻资讯 第 32 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/33/",
+   "lang": "zh",
+   "title": "新闻资讯 第 33 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/34/",
+   "lang": "zh",
+   "title": "新闻资讯 第 34 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/35/",
+   "lang": "zh",
+   "title": "新闻资讯 第 35 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/36/",
+   "lang": "zh",
+   "title": "新闻资讯 第 36 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/37/",
+   "lang": "zh",
+   "title": "新闻资讯 第 37 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/38/",
+   "lang": "zh",
+   "title": "新闻资讯 第 38 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/39/",
+   "lang": "zh",
+   "title": "新闻资讯 第 39 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/40/",
+   "lang": "zh",
+   "title": "新闻资讯 第 40 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/41/",
+   "lang": "zh",
+   "title": "新闻资讯 第 41 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/42/",
+   "lang": "zh",
+   "title": "新闻资讯 第 42 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/43/",
+   "lang": "zh",
+   "title": "新闻资讯 第 43 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/44/",
+   "lang": "zh",
+   "title": "新闻资讯 第 44 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/45/",
+   "lang": "zh",
+   "title": "新闻资讯 第 45 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/46/",
+   "lang": "zh",
+   "title": "新闻资讯 第 46 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/47/",
+   "lang": "zh",
+   "title": "新闻资讯 第 47 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/48/",
+   "lang": "zh",
+   "title": "新闻资讯 第 48 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/49/",
+   "lang": "zh",
+   "title": "新闻资讯 第 49 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/50/",
+   "lang": "zh",
+   "title": "新闻资讯 第 50 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/51/",
+   "lang": "zh",
+   "title": "新闻资讯 第 51 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/52/",
+   "lang": "zh",
+   "title": "新闻资讯 第 52 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/53/",
+   "lang": "zh",
+   "title": "新闻资讯 第 53 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/54/",
+   "lang": "zh",
+   "title": "新闻资讯 第 54 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/55/",
+   "lang": "zh",
+   "title": "新闻资讯 第 55 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/56/",
+   "lang": "zh",
+   "title": "新闻资讯 第 56 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/57/",
+   "lang": "zh",
+   "title": "新闻资讯 第 57 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/58/",
+   "lang": "zh",
+   "title": "新闻资讯 第 58 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/59/",
+   "lang": "zh",
+   "title": "新闻资讯 第 59 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/60/",
+   "lang": "zh",
+   "title": "新闻资讯 第 60 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/61/",
+   "lang": "zh",
+   "title": "新闻资讯 第 61 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/62/",
+   "lang": "zh",
+   "title": "新闻资讯 第 62 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/63/",
+   "lang": "zh",
+   "title": "新闻资讯 第 63 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/64/",
+   "lang": "zh",
+   "title": "新闻资讯 第 64 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/65/",
+   "lang": "zh",
+   "title": "新闻资讯 第 65 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/66/",
+   "lang": "zh",
+   "title": "新闻资讯 第 66 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/67/",
+   "lang": "zh",
+   "title": "新闻资讯 第 67 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/68/",
+   "lang": "zh",
+   "title": "新闻资讯 第 68 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/69/",
+   "lang": "zh",
+   "title": "新闻资讯 第 69 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/70/",
+   "lang": "zh",
+   "title": "新闻资讯 第 70 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/71/",
+   "lang": "zh",
+   "title": "新闻资讯 第 71 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/72/",
+   "lang": "zh",
+   "title": "新闻资讯 第 72 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/73/",
+   "lang": "zh",
+   "title": "新闻资讯 第 73 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/74/",
+   "lang": "zh",
+   "title": "新闻资讯 第 74 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/75/",
+   "lang": "zh",
+   "title": "新闻资讯 第 75 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/76/",
+   "lang": "zh",
+   "title": "新闻资讯 第 76 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/77/",
+   "lang": "zh",
+   "title": "新闻资讯 第 77 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/78/",
+   "lang": "zh",
+   "title": "新闻资讯 第 78 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/79/",
+   "lang": "zh",
+   "title": "新闻资讯 第 79 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/80/",
+   "lang": "zh",
+   "title": "新闻资讯 第 80 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/81/",
+   "lang": "zh",
+   "title": "新闻资讯 第 81 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/82/",
+   "lang": "zh",
+   "title": "新闻资讯 第 82 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/83/",
+   "lang": "zh",
+   "title": "新闻资讯 第 83 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/84/",
+   "lang": "zh",
+   "title": "新闻资讯 第 84 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-10/",
+   "lang": "zh",
+   "title": "高速公路远距离供电：询价要提供哪些参数？6项资料清单_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-09/",
+   "lang": "zh",
+   "title": "高速远供非标定制：怎么远程监控？RS485、告警与重启配置_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-08/",
+   "lang": "zh",
+   "title": "高速远供质保：后期要扩容，主干线和回路怎么预留？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-07/",
+   "lang": "zh",
+   "title": "高速远供招标：拓扑怎么布？点对点、集中供多点与分段比较_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-06/",
+   "lang": "zh",
+   "title": "高速远供价格：防雷接地怎么做？SPD分级与IP等级选择_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-05/",
+   "lang": "zh",
+   "title": "高速远供厂家：末端48V/220V怎么匹配？最低输入电压核对_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-04/",
+   "lang": "zh",
+   "title": "高速远供对比：电缆截面怎么选？12km回路核算示例_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-03/",
+   "lang": "zh",
+   "title": "高速远供改造：局端容量选多大？并机与N+1配置说明_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-02/",
+   "lang": "zh",
+   "title": "收费站远供：负载怎么统计？同时率与20%余量的取法_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-01/",
+   "lang": "zh",
+   "title": "高速监控远供：压降怎么算？以9km、3.0kW为例_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s28/",
+   "lang": "zh",
+   "title": "高速远供非标定制：路侧非标柜与模块定制流程_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s27/",
+   "lang": "zh",
+   "title": "高速远供质保：高速远供设备交期与质保怎么约定？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s26/",
+   "lang": "zh",
+   "title": "高速远供招标：高速远供设备招标技术要求模板_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s25/",
+   "lang": "zh",
+   "title": "高速远供价格：高速公路远供设备报价由什么决定？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s24/",
+   "lang": "zh",
+   "title": "高速远供厂家：高速公路远供电源厂家怎么选？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s23/",
+   "lang": "zh",
+   "title": "高速远供对比：高速远供和沿线本地取电比省在哪？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s22/",
+   "lang": "zh",
+   "title": "高速远供改造：高速旧路段远供加装：不停车施工怎么做？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s21/",
+   "lang": "zh",
+   "title": "收费站远供：收费站与服务区怎么集中配电？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s20/",
+   "lang": "zh",
+   "title": "高速监控远供：高速公路沿线监控怎么远供？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s19/",
+   "lang": "zh",
+   "title": "智慧公路远供：智慧公路 RSU、雷达与摄像机怎么集中供电？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s18/",
+   "lang": "zh",
+   "title": "ETC门架远供：高速公路 ETC 门架远距离供电怎么做？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s17/",
+   "lang": "zh",
+   "title": "高速远供巡检：高速远供日常巡检清单_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s16/",
+   "lang": "zh",
+   "title": "高速远供故障排查：高速远供故障怎么排查？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s15/",
+   "lang": "zh",
+   "title": "高速远供运维：高速公路冬季低温与夏季高温怎么运维？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s14/",
+   "lang": "zh",
+   "title": "高速远供防雷接地怎么做？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s13/",
+   "lang": "zh",
+   "title": "高速远供接线图与门架安装要点_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s12/",
+   "lang": "zh",
+   "title": "高速远供备电：高速远供的备电与扩容怎么设计？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s11/",
+   "lang": "zh",
+   "title": "高速供电电压不够：高速远供末端电压不够怎么办？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s10/",
+   "lang": "zh",
+   "title": "高速路侧设备功耗：门架与路侧设备功耗清单怎么列？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s09/",
+   "lang": "zh",
+   "title": "高速远供电缆选择：高速公路远供电缆怎么选？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s08/",
+   "lang": "zh",
+   "title": "高速远供回路：一个回路能带几个 ETC 门架？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s07/",
+   "lang": "zh",
+   "title": "高速远供压降计算：ETC 门架供电距离与压降怎么算？含算例_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s06/",
+   "lang": "zh",
+   "title": "高速公路远供选型：高速公路远供系统怎么选？按路段五步算配置_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s05/",
+   "lang": "zh",
+   "title": "ETC门架供电：ETC 门架的负载与供电特点_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s04/",
+   "lang": "zh",
+   "title": "高速远供系统组成：高速公路远供系统由哪些设备组成？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s03/",
+   "lang": "zh",
+   "title": "高速远供对比：高速远供和交流远供有什么区别？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s02/",
+   "lang": "zh",
+   "title": "高速远供原理：高速远供为什么要在收费站机房集中升压？_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s01/",
+   "lang": "zh",
+   "title": "高速公路远距离供电是什么？收费站升压+沿线降压讲清_高速远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "en/",
+   "lang": "en",
+   "title": "Highway Remote Power | ETC Gantry & Roadside Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/",
+   "lang": "en",
+   "title": "Highway Remote Power Products | Head-end, Line, Terminal & Outdoor Equipment | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/headend/",
+   "lang": "en",
+   "title": "Head-end Generation – Highway Remote Power Equipment | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/headend/power-generator.html",
+   "lang": "en",
+   "title": "Remote Feeding Power Generator ZGY-SG | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/headend/modular-rack.html",
+   "lang": "en",
+   "title": "Modular Remote Power Rack ZGY-RM | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/transmission/",
+   "lang": "en",
+   "title": "Line Transmission & Isolation – Highway Remote Power Equipment | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/transmission/outdoor-isolation-converter.html",
+   "lang": "en",
+   "title": "Outdoor Isolation Converter (Dual Enclosure) ZGY-ITB | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/terminal/",
+   "lang": "en",
+   "title": "Terminal Conversion & Distribution – Highway Remote Power Equipment | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/terminal/intelligent-conversion-cabinet.html",
+   "lang": "en",
+   "title": "Intelligent Terminal Power Conversion Cabinet ZGY-ATS | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/terminal/remote-terminal.html",
+   "lang": "en",
+   "title": "Remote Feeding System Terminal ZGY-RT | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/",
+   "lang": "en",
+   "title": "Outdoor Cabinets & Power Modules – Highway Remote Power Equipment | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/smart-outdoor-cabinet.html",
+   "lang": "en",
+   "title": "Smart Outdoor Remote Power Cabinet ZGY-OC | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/integrated-outdoor-cabinet.html",
+   "lang": "en",
+   "title": "Integrated Outdoor Remote Power Cabinet ZGY-OI | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/smart-distribution-cabinet.html",
+   "lang": "en",
+   "title": "Integrated Intelligent Distribution & Remote Power Cabinet ZGY-PD | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/cast-aluminum-module.html",
+   "lang": "en",
+   "title": "Cast-aluminium Waterproof Remote Power Module ZGY-M | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/aluminum-module.html",
+   "lang": "en",
+   "title": "Aluminium-housing Outdoor Remote Power Module ZGY-ML | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/",
+   "lang": "en",
+   "title": "Highway Remote Power Solutions by Application | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/etc-gantry.html",
+   "lang": "en",
+   "title": "Expressway ETC Gantry & Roadside Remote Power | Highway Remote Power Solution | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/smart-highway.html",
+   "lang": "en",
+   "title": "Smart Highway Roadside Sensing Remote Power | Highway Remote Power Solution | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/highway-surveillance.html",
+   "lang": "en",
+   "title": "Expressway Route Video Surveillance Remote Power | Highway Remote Power Solution | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/toll-service-area.html",
+   "lang": "en",
+   "title": "Toll Station, Service Area & Monitoring Centre Power | Highway Remote Power Solution | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/guide.html",
+   "lang": "en",
+   "title": "Highway Remote Power Sizing Guide – Five Steps to Select a System | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/voltage-drop.html",
+   "lang": "en",
+   "title": "Remote Power Voltage Drop Calculator | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/compare.html",
+   "lang": "en",
+   "title": "DC Remote Power vs AC Remote Power vs Local Supply | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/principle.html",
+   "lang": "en",
+   "title": "How DC Remote Power Works – System Principle | Highway Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/faq.html",
+   "lang": "en",
+   "title": "Highway Remote Power FAQ – Frequently Asked Questions | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/cases/",
+   "lang": "en",
+   "title": "Highway Remote Power Project Reference Templates | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/cases/etc-gantry.html",
+   "lang": "en",
+   "title": "Highway Remote Power Case Reference: Expressway ETC Gantry Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/cases/smart-road.html",
+   "lang": "en",
+   "title": "Highway Remote Power Case Reference: Remote Power Reference Project | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/support/downloads.html",
+   "lang": "en",
+   "title": "Highway Remote Power Technical Downloads – Selection Manuals & Datasheets | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/support/installation.html",
+   "lang": "en",
+   "title": "Highway Remote Power Installation & Commissioning Guide | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/support/inquiry-checklist.html",
+   "lang": "en",
+   "title": "Request a Highway Remote Power Quote – Six Inputs for a Fast Proposal | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/about/",
+   "lang": "en",
+   "title": "About NH POWER – Highway Remote Power Manufacturer | Jinan Nenghua",
+   "type": ""
+  },
+  {
+   "rel": "en/about/factory.html",
+   "lang": "en",
+   "title": "NH POWER Factory – Manufacturing & Testing | Highway Remote Power",
+   "type": ""
+  },
+  {
+   "rel": "en/contact/",
+   "lang": "en",
+   "title": "Contact NH POWER – Highway Remote Power Engineering & Sales",
+   "type": ""
+  },
+  {
+   "rel": "en/news/",
+   "lang": "en",
+   "title": "Highway Remote Power News & Technical Insights | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/voltage-drop/",
+   "lang": "en",
+   "title": "How to calculate voltage drop on a 400–1500 V  | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/rfq-checklist/",
+   "lang": "en",
+   "title": "Five inputs every remote power RFQ should incl | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/dc-vs-local-ac/",
+   "lang": "en",
+   "title": "DC remote power vs local AC connections for sc | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/ip65-vs-ip67/",
+   "lang": "en",
+   "title": "IP65 vs IP67: choosing outdoor enclosures and  | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/spd-and-earthing/",
+   "lang": "en",
+   "title": "Designing surge protection and earthing for lo | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/commissioning/",
+   "lang": "en",
+   "title": "A practical checklist for remote power commiss | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "privacy/",
+   "lang": "zh",
+   "title": "隐私政策_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "en/privacy/",
+   "lang": "en",
+   "title": "Privacy Policy | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "sitemap/",
+   "lang": "zh",
+   "title": "网站地图_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "en/sitemap/",
+   "lang": "en",
+   "title": "Highway Remote Power Site Map – All Pages | NH POWER",
+   "type": ""
+  }
+ ]
+}
