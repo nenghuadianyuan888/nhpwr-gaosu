@@ -21,8 +21,8 @@
     },
     "zearches": {
       "status": "failed",
-      "detail": "异常: Session.request() got an unexpected keyword argument 'session'",
-      "at": "2026-12-27T12:31:56+08:00"
+      "detail": "Zearches 提交未进入预约:  Free Website Directory &amp; Website Submission | Zearches Skip to content Zearches . Menu Browse directory Latest submissions How it works",
+      "at": "2026-12-27T12:35:27+08:00"
     },
     "develif": {
       "status": "root_domain_only",
@@ -48,5 +48,5 @@
     ],
     "access_token": "31d5e1062288bbc249b186bbef5b527ab749ea7da806a0d9a3f93e484393"
   },
-  "updated_at": "2026-12-27T12:35:02+08:00"
+  "updated_at": "2026-12-27T12:35:27+08:00"
 }
