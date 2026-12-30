@@ -32,9 +32,9 @@
     },
     "telegraph": {
       "status": "published",
-      "url": "https://telegra.ph/高速远供压降计算询价要提供哪些参数6项资料清单--Nenghua-Highway-Remote-Power-12-29",
-      "detail": "Telegraph 新页面已发布，指向 https://gaosu.nhpwr.com/news/daily-20261229-10/",
-      "at": "2026-12-29T16:47:34+08:00"
+      "url": "https://telegra.ph/高速路侧设备功耗询价要提供哪些参数6项资料清单--Nenghua-Highway-Remote-Power-12-30",
+      "detail": "Telegraph 新页面已发布，指向 https://gaosu.nhpwr.com/news/daily-20261230-10/",
+      "at": "2026-12-30T16:30:34+08:00"
     },
     "quukke": {
       "status": "published",
@@ -329,9 +329,16 @@
         "title": "高速远供压降计算：询价要提供哪些参数？6项资料清单 | Nenghua Highway Remote Power",
         "target": "https://gaosu.nhpwr.com/news/daily-20261229-10/",
         "at": "2026-12-29T16:47:34+08:00"
+      },
+      {
+        "date": "2026-12-30",
+        "url": "https://telegra.ph/高速路侧设备功耗询价要提供哪些参数6项资料清单--Nenghua-Highway-Remote-Power-12-30",
+        "title": "高速路侧设备功耗：询价要提供哪些参数？6项资料清单 | Nenghua Highway Remote Power",
+        "target": "https://gaosu.nhpwr.com/news/daily-20261230-10/",
+        "at": "2026-12-30T16:30:34+08:00"
       }
     ],
     "access_token": "31d5e1062288bbc249b186bbef5b527ab749ea7da806a0d9a3f93e484393"
   },
-  "updated_at": "2026-12-29T16:47:36+08:00"
+  "updated_at": "2026-12-30T16:30:34+08:00"
 }
