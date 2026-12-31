@@ -1,13 +1,13 @@
 {
  "full_indexnow_at": "2026-12-27 09:51:13 +0800",
  "full_indexnow_count": 5203,
- "bing_sitemap_ping_at": "2026-12-31 14:31:25 +0800",
- "google_sitemap_ping_at": "2026-12-31 14:31:25 +0800",
+ "bing_sitemap_ping_at": "2026-12-31 18:48:19 +0800",
+ "google_sitemap_ping_at": "2026-12-31 18:48:19 +0800",
  "last_run": {
-  "at": "2026-12-31 14:31:25 +0800",
+  "at": "2026-12-31 18:48:19 +0800",
   "site": "gaosu",
   "host": "gaosu.nhpwr.com",
-  "url_count": 5244,
+  "url_count": 6271,
   "bing_sitemap_ping": [
    {
     "sitemap": "https://gaosu.nhpwr.com/sitemap.xml",
