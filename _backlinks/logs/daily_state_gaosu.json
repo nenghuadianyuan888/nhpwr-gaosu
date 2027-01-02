@@ -32,9 +32,9 @@
     },
     "telegraph": {
       "status": "published",
-      "url": "https://telegra.ph/城市管廊高速视频监控远供厂家怎么选资质案例与交付核验清单--Nenghua-Highway-Remote-Power-01-01",
-      "detail": "Telegraph 新页面已发布，指向 https://gaosu.nhpwr.com/news/daily-20270101-10/",
-      "at": "2027-01-01T16:53:25+08:00"
+      "url": "https://telegra.ph/城市管廊路侧设备远供日常怎么维护月度与季度巡检清单--Nenghua-Highway-Remote-Power-01-02",
+      "detail": "Telegraph 新页面已发布，指向 https://gaosu.nhpwr.com/news/daily-20270102-10/",
+      "at": "2027-01-02T16:24:10+08:00"
     },
     "quukke": {
       "status": "published",
@@ -350,9 +350,16 @@
         "title": "城市管廊高速视频监控远供厂家怎么选？资质、案例与交付核验清单 | Nenghua Highway Remote Power",
         "target": "https://gaosu.nhpwr.com/news/daily-20270101-10/",
         "at": "2027-01-01T16:53:25+08:00"
+      },
+      {
+        "date": "2027-01-02",
+        "url": "https://telegra.ph/城市管廊路侧设备远供日常怎么维护月度与季度巡检清单--Nenghua-Highway-Remote-Power-01-02",
+        "title": "城市管廊路侧设备远供日常怎么维护？月度与季度巡检清单 | Nenghua Highway Remote Power",
+        "target": "https://gaosu.nhpwr.com/news/daily-20270102-10/",
+        "at": "2027-01-02T16:24:10+08:00"
       }
     ],
     "access_token": "31d5e1062288bbc249b186bbef5b527ab749ea7da806a0d9a3f93e484393"
   },
-  "updated_at": "2027-01-01T16:53:26+08:00"
+  "updated_at": "2027-01-02T16:24:10+08:00"
 }
