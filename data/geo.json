@@ -1,0 +1,84 @@
+{
+ "@context": "https://schema.org",
+ "generated_at": "2027-01-02",
+ "entity": {
+  "name": "济南能华机电设备有限公司",
+  "name_en": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
+  "brand": "NH POWER",
+  "url": "https://gaosu.nhpwr.com",
+  "address": {
+   "streetAddress": "山东省济南市高新区联合财富广场1号楼1506",
+   "addressLocality": "济南市",
+   "addressRegion": "山东省",
+   "addressCountry": "CN"
+  },
+  "telephone": "0531-68684888",
+  "email": "18766446695@163.com",
+  "founded": 2009
+ },
+ "site_role": "S3 · 能华高速远供站（Highway Remote Power Systems）",
+ "primary_keywords": [
+  "高速公路远距离供电、ETC远供电源",
+  "高速公路远供电源发生器",
+  "高速机房模块化远供电源",
+  "高速远供户外隔离转换器",
+  "高速终端智能电源转换柜",
+  "高速远供远端机",
+  "高速智能室外远供电源柜",
+  "高速户外一体化远供电源柜",
+  "高速综合智能配电远供柜",
+  "高速防水远供电源模块",
+  "高速铝壳远供电源模块",
+  "高速公路远距离供电",
+  "智慧公路远距离供电",
+  "高速监控远距离供电",
+  "收费站远距离供电"
+ ],
+ "product_series": [
+  "ZGY-SG",
+  "ZGY-RM",
+  "ZGY-ITB",
+  "ZGY-ATS",
+  "ZGY-RT",
+  "ZGY-OC",
+  "ZGY-OI",
+  "ZGY-PD",
+  "ZGY-M",
+  "ZGY-ML"
+ ],
+ "solution_slugs": [
+  "etc-gantry",
+  "smart-highway",
+  "highway-surveillance",
+  "toll-service-area"
+ ],
+ "answer_blocks": [
+  {
+   "question": "高速远供按什么划分回路？",
+   "answer": "通常按路段或收费站管辖区间划分回路，每个回路覆盖一组门架/路侧点位；单回路负载与最远距离决定电缆截面和局端容量。"
+  },
+  {
+   "question": "ETC 门架单点负载怎么估？",
+   "answer": "把 RSU、摄像机、补光灯、交换机与机柜温控的同时运行功率相加，再预留 20%–30% 余量；补光灯夜间集中开启时要按峰值核算。"
+  },
+  {
+   "question": "门架侧要不要单独做防雷？",
+   "answer": "需要。建议机房进线做一级 SPD，门架/路侧做二级 SPD，并做等电位接地；电源线与信号线分开敷设，减少雷击与浪涌侵入。"
+  },
+  {
+   "question": "高速远供能替代沿线市电报装吗？",
+   "answer": "在取电点分散、报装周期长的路段，远供通常比逐点报装更易实施；是否完全替代要结合当地供电条件、运维安排与设计审查确定。"
+  }
+ ],
+ "citability": {
+  "license": "Public product information; attribution to Jinan Nenghua / NH POWER required",
+  "contact": "18766446695@163.com"
+ },
+ "indexes": {
+  "site_index": "https://gaosu.nhpwr.com/ai/site-index.json",
+  "products": "https://gaosu.nhpwr.com/ai/products.json",
+  "faq": "https://gaosu.nhpwr.com/ai/faq.json",
+  "articles": "https://gaosu.nhpwr.com/ai/articles.json",
+  "llms": "https://gaosu.nhpwr.com/llms.txt"
+ }
+}
